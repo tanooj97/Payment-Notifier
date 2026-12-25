@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "paymentnotifier",
+  "version": "${version}",
+  "name": "Payment Notifier",
+  "description": "Compact Donut SMP payment alerts with categorized notifications and timestamped chat entries.",
+  "authors": ["Tanooj"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/paymentnotifier/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.tanooj.paymentnotifier.PaymentNotifierClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
